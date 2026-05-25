@@ -1,0 +1,6 @@
+{
+  "name": "命理小羅盤",
+  "description": "綜合八字、紫微斗數、人類圖、星座與姓名學之運勢命理分析羅盤，提供個性化建議、天賦事業領域及流年大運。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
